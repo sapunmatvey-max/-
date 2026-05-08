@@ -1,0 +1,46 @@
+.main{
+    margin: 0.5px;
+}
+.h1>img{
+    width: 500px;
+
+}
+.h2{
+    font-size: 25px;
+}
+.dop{
+    font-size: 15px;
+
+}
+.img{
+        border-style: solid;
+        border-color: rgb(72, 72, 72);
+        border-width: 10px;
+        float: right;
+}
+.img>p{
+    text-align: center;
+}
+.img>img{
+    width: 400px;
+}
+.cartinka>img{
+    width: 400px;
+    float: right;
+}
+.title>img{
+    width: 1px;
+}
+
+.cartinka{
+    text-align: center;
+}
+.tex{
+    font-size: 30px;
+}
+span{
+    font-weight: bold;
+}
+.gol>img{
+    width: 300px;
+}
